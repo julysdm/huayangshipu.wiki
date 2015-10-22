@@ -1,13 +1,13 @@
-Sprint goal
+#Sprint goal
 
-List the US you will implement 
+##List the US you will implement 
 目标：#US1界面制作
      #US2功能实
 
-Label
+##Label
 Sprint 1 backlog
             
-Decompose each story into tasks
+##Decompose each story into tasks
 ●	 #US1
 ○	#T1 - 提出大概功能以及大概设计
 ○	#T2 -收集图片与制作界面 
@@ -17,7 +17,7 @@ Decompose each story into tasks
 ○	#T5-代码融合
 
 
-Assign the tasks to dev
+##Assign the tasks to dev
 ●	#T1
 ○	黄洁珊、苏丹湄
 ○	时间，一天
