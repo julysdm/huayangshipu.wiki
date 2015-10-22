@@ -1,7 +1,7 @@
 1、黄洁珊：729067441@qq.com 
 2、苏丹湄：313748244@qq.com
 3、王涵雨: 1420895766@qq.com  
-  
+
 Roles：  
 1、Product Owner: 黄洁珊 
 2、ScrumMaster：苏丹湄、王涵雨  
