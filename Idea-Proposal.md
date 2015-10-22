@@ -1,8 +1,9 @@
 第一周
 
-.#花样食谱
-## 花样食谱的主题是：
-*为不会做菜的伙伴们提供一些常用的食谱
+#.花样食谱
+
+## The themes of huayangshipu are：
+*为不会做菜的伙伴们提供一些常用的食谱 
 *为不知道要吃什么的伙伴们提供选择
 
 ##What is the name of the app you want to develop? (Tentative  name)
