@@ -1,6 +1,6 @@
 第一周
 
-#.花样食谱
+#花样食谱
 
 ## The themes of huayangshipu are：
 *为不会做菜的伙伴们提供一些常用的食谱 
