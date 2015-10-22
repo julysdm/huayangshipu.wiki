@@ -8,9 +8,9 @@ Emails：
 3、王涵雨: 1420895766@qq.com  
 
 Roles：  
-1、Product Owner: 黄洁珊 
-2、ScrumMaster：苏丹湄、王涵雨  
-3、Team：黄洁珊、苏丹湄、王涵雨
+1、Product Owner: 黄洁珊  
+2、ScrumMaster：苏丹湄、王涵雨    
+3、Team：黄洁珊、苏丹湄、王涵雨  
 
 ## Short description of the app
 这个APP能提供相当详细的菜谱，是照着就能做出食物的菜谱它告诉我食材具体用量，还有适合什么样的年龄群吃；
@@ -23,14 +23,13 @@ Roles：
 ## Product Backlog
 
 ## Architecture &Design
-story name        important        sprint        principal         comments status
-主界面                     1 
-登录界面                 5                   1              王涵雨      用户注册登录APP,即可上传保存食谱食材 
-自制食谱                3                   1             苏丹湄 用户对自己拿手或自创或喜欢的食谱可上传补充食谱 
-今日滋味                 3                      2            黄洁珊      根据你用APP的记录及偏好，每天推荐各种菜式。 
-食材搭配                 4                      2               待定         输入一样或几样食材，通过搜索找出最佳搭配和不宜搭配 
-摇一摇得食谱          3                       3               待定         通过摇一摇随机推荐各种受欢迎的食谱 
-爱照相馆                   2                       3               待定         拍照上传分享Content
+story name        important        sprint        principal         comments status  
+主界面                 1               1            王涵雨             App的主界面
+登录界面               5               1            王涵雨        用户注册登录APP,即可上传保存食谱食材   
+自制食谱               3               1            苏丹湄    用户对自己拿手或自创或喜欢的食谱可上传补充食谱   
+今日滋味               3               2            黄洁珊       根据你用APP的记录及偏好，每天推荐各种菜式   
+食材搭配               4               2            黄洁珊        输入一样或几样食材，通过搜索找出最佳搭配和不宜搭配 
+爱照相馆               2               3            苏丹湄             拍照上传分享
 
 ## Content
 
