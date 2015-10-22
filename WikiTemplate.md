@@ -42,13 +42,21 @@ o	…
 •	Reports on testing
 Process description
 •	Reflection on the process used during the project (to be done at the end of the semester)
+•	短时间开发一个app对于我们几个编程能力不行专业知识缺乏的人来说难度很大，在做这个食谱app的过程中，我们有在不断的学习，也有在不断地进步，不过还是由于我们的时间问题，导致我们的app暂时没能实现所有的功能，我们会努力的。
 Communications
 •	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+•	我们的成员都是一个宿舍的，平时交流的机会比较多，所以沟通没什么问题，对这个app的看法也基本一致。
 Calendar 
 •	Link
+•	第一至三周完成界面的设计；
+•	第四至六周完成功能的实现；
+•	第七周完成代码的整合；
+•	第八周完成展示的PPT
 Tools
 •	List of tools for the project organized by Project Management, Technical and Communications tools
 •	List all the tools
+•	Eclipse、Android SDK、安卓手机
+•	
 
 NB: 
 •	The organization of the wiki is important
