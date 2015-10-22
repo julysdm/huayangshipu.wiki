@@ -19,8 +19,10 @@ Roles：
 能根据家里现有的食材，搜索出这些食材能做的菜式以供抉择。
 
 ## Idea Proposal
+http://pan.baidu.com/s/1i38jYhn 
 
 ## Product Backlog
+http://pan.baidu.com/s/1bn6uu43 
 
 ## Architecture &Design
 story name        important        sprint        principal         comments status  
