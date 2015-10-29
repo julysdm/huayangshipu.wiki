@@ -7,13 +7,13 @@ In this document you will describe what process and tools you used to develop th
 We use scrum methodology to manage our developing. Dividing requirements into small parts and one week sprint for a visible demo make us find our problems in requirements and coding more quickly. It makes us adjust our work towards the right direction.
 ##Requirements
 •	Description of the process and tools  
-•	日常生活的启发    
+•	日常生活的启发。eclipse      
 •	What worked well?  
 •	What did not work well?  
 •	What could be improved?  
 ##Design
 •	Description of the process and tools  
-•	过程很艰辛，因为老师要我们学的软件很多，有时候安装软件都要花一两天，而且全部都是自学所以探索的过程很艰辛。Eclipse的安装环境也花费了很多时间。    
+•	过程很艰辛，因为老师要我们学的软件很多，有时候安装软件都要花一两天，而且全部都是自学所以探索的过程很艰辛。Eclipse的安装环境也花费了很多时间。eclipse      
 •	What worked well?  
 •	我们的软件是分成几个模块完成的，每个人负责各自的功能，最后再通过整合连成一个粗糙的可运行的软件，最后再进行优化，美图。  
 •	What did not work well?  
@@ -22,7 +22,8 @@ We use scrum methodology to manage our developing. Dividing requirements into sm
 •	数据库是可以增删改查，打开相册功能，这些都是需要更多时间就可以完善的。  
 
 ##Implementation
-•	Description of the process and tools  
+•	Description of the process and tools 
+        eclipse   
 •	What worked well?  
 •	基本每个功能都能在规定时间内完成。  
 •	What did not work well?  
