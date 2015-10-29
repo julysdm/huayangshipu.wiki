@@ -1,20 +1,21 @@
 #Sprint goal
 
 ##List the US you will implement 
-目标：#US1界面制作
-     #US2功能实
+目标：  
+     #US1界面制作       
+     #US2功能实  
 
 ##Label
 Sprint 1 backlog
             
 ##Decompose each story into tasks
-●	 #US1 
-○	#T1 - 提出大概功能以及大概设计 
-○	#T2 -收集图片与制作界面  
-●	#US2  
-○	#T4-功能实现 
-○	#T5- 连数据库 
-○	#T5-代码融合 
+●	 #US1   
+○	#T1 - 提出大概功能以及大概设计   
+○	#T2 -收集图片与制作界面    
+●	#US2     
+○	#T4-功能实现  
+○	#T5- 连数据库  
+○	#T6-代码融合  
 
 
 ##Assign the tasks to dev
