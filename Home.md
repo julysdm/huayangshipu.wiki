@@ -36,8 +36,8 @@ story name        important        sprint        principal         comments stat
 ## Content
 
 ##Scrums
-Sprint 1完成环境的配置以及对开发APP各方面知识的了解，大致的框架能有些了解；能做出一些基本的界面。
-Sprint 2，对所设计的APP的界面进行美工，完成大所有界面的开发，尽量能连上数据库。
+Sprint 1完成环境的配置以及对开发APP各方面知识的了解，大致的框架能有些了解；能做出一些基本的界面。   
+Sprint 2，对所设计的APP的界面进行美工，完成大所有界面的开发，尽量能连上数据库。   
 Sprint 3，进一步完善APP的各方面基本功能，实现联网功能，基本实现APP的功能。
 ## Demo & Retrospectives
 
