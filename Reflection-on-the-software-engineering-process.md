@@ -22,7 +22,7 @@ We use scrum methodology to manage our developing. Dividing requirements into sm
 •	数据库是可以增删改查，打开相册功能，这些都是需要更多时间就可以完善的。  
 
 ##Implementation
-•	Description of the process and tools 
+•	Description of the process and tools   
         eclipse   
 •	What worked well?  
 •	基本每个功能都能在规定时间内完成。  
